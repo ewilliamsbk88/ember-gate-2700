@@ -6,16 +6,16 @@
 var _lucidereact = require('lucide-react');
 
 function Week4DayA() {
-  const [stage, setStage] = _react2.default.useState(0);
+  const [stage, setStage] = _react2.default.useState(1);
 
   const handleNext = () => {
     if (stage < 3) setStage(stage + 1);
   };
 
-  const handleReset = () => setStage(0);
+  const handleReset = () => setStage(1);
 
   const streamDetails = {
-    date: "Friday, 7:00 PM EST",
+    date: "Tonight, 7:00 PM EST",
     platform: "Twitch (Ember Gate official channel)",
     format: "Priya plays the first 60-90 minutes of Shattered Vigil",
     features: [
@@ -117,7 +117,7 @@ function Week4DayA() {
             , _react2.default.createElement('span', { className: "text-sm font-medium uppercase tracking-wide"   ,}, "Week 4, Day A — Ember Gate Studios"       )
           )
           , _react2.default.createElement('h1', { className: "text-3xl font-bold text-white mb-1"   ,}, "The Stream" )
-          , _react2.default.createElement('p', { className: "text-gray-400",}, "Monday morning — Four days until showtime"      )
+          , _react2.default.createElement('p', { className: "text-gray-400",}, "Monday morning — Hours days until showtime"      )
         )
 
         /* Countdown */
@@ -132,7 +132,7 @@ function Week4DayA() {
             )
           )
           , _react2.default.createElement('div', { className: "text-right",}
-            , _react2.default.createElement('p', { className: "text-purple-400 font-bold text-2xl"  ,}, "4 days" )
+            , _react2.default.createElement('p', { className: "text-purple-400 font-bold text-2xl"  ,}, "Today" )
             , _react2.default.createElement('p', { className: "text-gray-500 text-sm" ,}, "to prepare" )
           )
         )
