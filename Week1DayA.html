@@ -312,19 +312,6 @@ function SlackAndTwitterMockup() {
             )
           )
         )
-        /* Instructor Note */
-        , _react2.default.createElement('div', { className: "mt-6 bg-gray-800 rounded-lg p-4 border-l-4 border-yellow-500"     ,}
-          , _react2.default.createElement('p', { className: "text-yellow-500 font-semibold text-sm uppercase tracking-wide mb-1"     ,}, "Instructor Note" )
-          , _react2.default.createElement('p', { className: "text-gray-300 text-sm" ,}
-                      , view === 'friday'
-              ? "Let students read this silently, then ask: \"How is this studio doing? What is everyone feeling?\" Do not hint at what comes next. Then move to the Slack Thread."
-              : view === 'slack' 
-              ? "Let students read this silently, then ask: \"What's happening here? What do you notice?\" Give them a moment to react before revealing the tweet."
-              : view === 'tweet'
-              ? "After revealing this, pause. Let the weight of it land. Then ask: \"If you worked at Ember Gate, what would you be feeling right now?\" Then reveal Marcus's message."
-              : "This was posted four minutes after the tweet, under the morning standup thread, so the team only finds it now. Ask: \"Is this a warning, a threat, or a goodbye? What in the wording makes you say that?\" Do not tell them which."
-          )
-        )
       )
     )
   );
