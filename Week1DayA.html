@@ -5,13 +5,23 @@
   <script src="https://puc.poecdn.net/authenticated_preview_page/disableWebRTC.9710cebe07429a9e8e06.js"></script><meta name="x-poe-allow-downloads" content="true"><meta name="x-poe-datastore-behavior" content="disabled"><script src="https://puc.poecdn.net/authenticated_preview_page/tw.b9024aecac666455e183.js"></script><script src="https://puc.poecdn.net/authenticated_preview_page/deps.faccd16000d314dc16d5.js"></script><script src="https://puc.poecdn.net/authenticated_preview_page/exports.b0f0f482cdeb5302b0b9.js"></script><script src="https://puc.poecdn.net/authenticated_preview_page/renderer.75c73ae6b4235f62945a.js"></script><script>Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }var _react = require('react'); var _react2 = _interopRequireDefault(_react);
 
 function SlackAndTwitterMockup() {
-  const [view, setView] = _react2.default.useState('slack');
+  const [view, setView] = _react2.default.useState('friday');
 
   return (
     _react2.default.createElement('div', { className: "min-h-screen bg-gray-900 p-6"  ,}
       , _react2.default.createElement('div', { className: "max-w-2xl mx-auto" ,}
         /* Navigation Tabs */
         , _react2.default.createElement('div', { className: "flex gap-2 mb-6"  ,}
+          , _react2.default.createElement('button', {
+            onClick: () => setView('friday'),
+            className: `px-4 py-2 rounded-lg font-medium transition-colors ${
+              view === 'friday'
+                ? 'bg-orange-600 text-white'
+                : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
+            }`,}
+, "Friday"
+
+          )
           , _react2.default.createElement('button', {
             onClick: () => setView('slack'),
             className: `px-4 py-2 rounded-lg font-medium transition-colors ${
@@ -44,6 +54,81 @@ function SlackAndTwitterMockup() {
           )
         )
 
+        /* Friday */
+        , view === 'friday' && (
+          _react2.default.createElement('div', { className: "bg-gray-800 rounded-lg overflow-hidden shadow-xl"   ,}
+            , _react2.default.createElement('div', { className: "bg-gray-900 px-4 py-3 border-b border-gray-700"    ,}
+              , _react2.default.createElement('div', { className: "flex items-center gap-2"  ,}
+                , _react2.default.createElement('span', { className: "text-gray-400 text-lg" ,}, "#")
+                , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "general")
+              )
+            )
+            , _react2.default.createElement('div', { className: "p-4 space-y-4" ,}
+              , _react2.default.createElement('div', { className: "text-center text-gray-500 text-xs border-b border-gray-700 pb-2" ,}, "Friday, Jan 9")
+              , _react2.default.createElement('div', { className: "flex gap-3" ,}
+                , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-blue-600 flex items-center justify-center text-white font-bold flex-shrink-0" ,}, "P"
+                )
+                , _react2.default.createElement('div', null
+                  , _react2.default.createElement('div', { className: "flex items-baseline gap-2" ,}
+                    , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "Priya (Producer)" )
+                    , _react2.default.createElement('span', { className: "text-gray-500 text-xs" ,}, "5:42 PM" )
+                  )
+                  , _react2.default.createElement('p', { className: "text-gray-300 mt-1" ,}, "Okay everyone, stop what you're doing for one minute. The ramp test finished clean this afternoon: 1,500 concurrent, no drops, no desyncs. Art is locked, audio is locked, the build is feature complete. Launch is 19 days out and everything left is polish and paperwork. Alex, Marcus, that load balancer is the reason it held. Best week this studio has ever had. Go home. Sleep. 🎉"
+                  )
+                )
+              )
+              , _react2.default.createElement('div', { className: "flex gap-3" ,}
+                , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-green-600 flex items-center justify-center text-white font-bold flex-shrink-0" ,}, "C"
+                )
+                , _react2.default.createElement('div', null
+                  , _react2.default.createElement('div', { className: "flex items-baseline gap-2" ,}
+                    , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "Casey (Art Lead)" )
+                    , _react2.default.createElement('span', { className: "text-gray-500 text-xs" ,}, "5:46 PM" )
+                  )
+                  , _react2.default.createElement('p', { className: "text-gray-300 mt-1" ,}, "ART LOCKED. I'm going to lie on the floor now."
+                  )
+                )
+              )
+              , _react2.default.createElement('div', { className: "flex gap-3" ,}
+                , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-orange-600 flex items-center justify-center text-white font-bold flex-shrink-0" ,}, "J"
+                )
+                , _react2.default.createElement('div', null
+                  , _react2.default.createElement('div', { className: "flex items-baseline gap-2" ,}
+                    , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "Jordan (QA)" )
+                    , _react2.default.createElement('span', { className: "text-gray-500 text-xs" ,}, "5:51 PM" )
+                  )
+                  , _react2.default.createElement('p', { className: "text-gray-300 mt-1" ,}, "Launch checklist is at 11 of 14. I'll send the last three Monday. Genuinely great work, everyone."
+                  )
+                )
+              )
+              , _react2.default.createElement('div', { className: "flex gap-3" ,}
+                , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-purple-600 flex items-center justify-center text-white font-bold flex-shrink-0" ,}, "A"
+                )
+                , _react2.default.createElement('div', null
+                  , _react2.default.createElement('div', { className: "flex items-baseline gap-2" ,}
+                    , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "Alex (Backend Dev)" )
+                    , _react2.default.createElement('span', { className: "text-gray-500 text-xs" ,}, "5:58 PM" )
+                  )
+                  , _react2.default.createElement('p', { className: "text-gray-300 mt-1" ,}, "Good week. Don't jinx it."
+                  )
+                )
+              )
+              , _react2.default.createElement('div', { className: "flex gap-3" ,}
+                , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-indigo-600 flex items-center justify-center text-white font-bold flex-shrink-0" ,}, "M"
+                )
+                , _react2.default.createElement('div', null
+                  , _react2.default.createElement('div', { className: "flex items-baseline gap-2" ,}
+                    , _react2.default.createElement('span', { className: "text-white font-semibold" ,}, "Marcus Chen" )
+                    , _react2.default.createElement('span', { className: "text-gray-500 text-xs" ,}, "6:41 PM" )
+                  )
+                  , _react2.default.createElement('p', { className: "text-gray-300 mt-1" ,}, "Thanks. Have a good weekend."
+                  )
+                )
+              )
+            )
+          )
+        )
+
         /* Slack Thread */
         , view === 'slack' && (
           _react2.default.createElement('div', { className: "bg-gray-800 rounded-lg overflow-hidden shadow-xl"   ,}
@@ -57,6 +142,7 @@ function SlackAndTwitterMockup() {
 
             /* Messages */
             , _react2.default.createElement('div', { className: "p-4 space-y-4" ,}
+              , _react2.default.createElement('div', { className: "text-center text-gray-500 text-xs border-b border-gray-700 pb-2" ,}, "Monday, Jan 12")
               /* Message 1 */
               , _react2.default.createElement('div', { className: "flex gap-3" ,}
                 , _react2.default.createElement('div', { className: "w-10 h-10 rounded bg-green-600 flex items-center justify-center text-white font-bold flex-shrink-0"         ,}, "C"
@@ -230,7 +316,9 @@ function SlackAndTwitterMockup() {
         , _react2.default.createElement('div', { className: "mt-6 bg-gray-800 rounded-lg p-4 border-l-4 border-yellow-500"     ,}
           , _react2.default.createElement('p', { className: "text-yellow-500 font-semibold text-sm uppercase tracking-wide mb-1"     ,}, "Instructor Note" )
           , _react2.default.createElement('p', { className: "text-gray-300 text-sm" ,}
-                      , view === 'slack' 
+                      , view === 'friday'
+              ? "Let students read this silently, then ask: \"How is this studio doing? What is everyone feeling?\" Do not hint at what comes next. Then move to the Slack Thread."
+              : view === 'slack' 
               ? "Let students read this silently, then ask: \"What's happening here? What do you notice?\" Give them a moment to react before revealing the tweet."
               : view === 'tweet'
               ? "After revealing this, pause. Let the weight of it land. Then ask: \"If you worked at Ember Gate, what would you be feeling right now?\" Then reveal Marcus's message."
