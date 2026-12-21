@@ -73,7 +73,7 @@ function Week3DayB() {
         , _react2.default.createElement('div', { className: "mb-6",}
           , _react2.default.createElement('div', { className: "flex items-center gap-2 text-gray-500 mb-2"    ,}
             , _react2.default.createElement(_lucidereact.Clock, { className: "w-4 h-4" ,} )
-            , _react2.default.createElement('span', { className: "text-sm font-medium uppercase tracking-wide"   ,}, "Week 3, Day B — Ember Gate Studios"       )
+            , _react2.default.createElement('span', { className: "text-sm font-medium uppercase tracking-wide"   ,}, "Week 3, Wednesday — Ember Gate Studios"       )
           )
           , _react2.default.createElement('h1', { className: "text-3xl font-bold text-white mb-1"   ,}, "Drafting Under Pressure"  )
           , _react2.default.createElement('p', { className: "text-gray-400",}, "Wednesday, 12:30 PM — Less than 3 hours until the Kotaku deadline"           )
@@ -145,57 +145,13 @@ function Week3DayB() {
           })
         )
 
-        /* Toggle Coaching Prompts */
-        , _react2.default.createElement('div', { className: "flex justify-center mb-6"  ,}
-          , _react2.default.createElement('button', {
-            onClick: () => setShowPrompts(!showPrompts),
-            className: "flex items-center gap-2 bg-gray-800 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-gray-700 transition-colors"          ,}
-
-            , _react2.default.createElement(_lucidereact.MessageSquare, { className: "w-4 h-4" ,} )
-            , showPrompts ? 'Hide' : 'Show', " Coaching Prompts"
-          )
-        )
-
-        /* Coaching Prompts */
-        , showPrompts && (
-          _react2.default.createElement('div', { className: "bg-gray-900 rounded-lg p-5 border border-gray-800 mb-6"     ,}
-            , _react2.default.createElement('p', { className: "text-yellow-500 font-semibold text-sm uppercase tracking-wide mb-4"     ,}, "While They're Writing"  )
-            , _react2.default.createElement('div', { className: "space-y-4",}
-              , _react2.default.createElement('div', null
-                , _react2.default.createElement('p', { className: "text-white font-medium mb-2"  ,}, "For vague or hedging drafts:"    )
-                , _react2.default.createElement('ul', { className: "space-y-1 text-gray-400 text-sm"  ,}
-                  , _react2.default.createElement('li', null, "→ \"If I'm the Kotaku reporter, what's my headline based on this response?\""            )
-                  , _react2.default.createElement('li', null, "→ \"You're using a lot of passive voice. Who's responsible here?\""          )
-                  , _react2.default.createElement('li', null, "→ \"This sounds like a legal document. Is that the tone you want?\""            )
-                )
-              )
-              , _react2.default.createElement('div', null
-                , _react2.default.createElement('p', { className: "text-white font-medium mb-2"  ,}, "For overly aggressive drafts:"   )
-                , _react2.default.createElement('ul', { className: "space-y-1 text-gray-400 text-sm"  ,}
-                  , _react2.default.createElement('li', null, "→ \"If Marcus screenshots this and posts it, how does that play?\""           )
-                  , _react2.default.createElement('li', null, "→ \"You're attacking the YouTuber. What does that look like to neutral observers?\""            )
-                  , _react2.default.createElement('li', null, "→ \"Is being right more important than being effective?\""        )
-                )
-              )
-              , _react2.default.createElement('div', null
-                , _react2.default.createElement('p', { className: "text-white font-medium mb-2"  ,}, "For everyone:" )
-                , _react2.default.createElement('ul', { className: "space-y-1 text-gray-400 text-sm"  ,}
-                  , _react2.default.createElement('li', null, "→ \"What's the one thing you need this audience to believe after reading this?\""             )
-                  , _react2.default.createElement('li', null, "→ \"Read your first sentence out loud. Would you keep reading?\""          )
-                  , _react2.default.createElement('li', null, "→ \"What are you not saying—and is that strategic or evasive?\""          )
-                )
-              )
-            )
-          )
-        )
-
         /* The Meta-Lesson */
         , _react2.default.createElement('div', { className: "bg-gradient-to-r from-purple-500/10 to-blue-500/10 rounded-lg p-5 border border-purple-500/30"      ,}
           , _react2.default.createElement('div', { className: "flex items-center gap-2 mb-3"   ,}
             , _react2.default.createElement(_lucidereact.Shield, { className: "w-5 h-5 text-purple-400"  ,} )
             , _react2.default.createElement('p', { className: "text-white font-semibold" ,}, "The Deeper Challenge"  )
           )
-          , _react2.default.createElement('p', { className: "text-gray-300 text-sm leading-relaxed"  ,}, "Every document today is speaking to multiple audiences at once. The press statement will be read by players. The internal memo might leak. The investor talking points might need to become public later. Students should be thinking: "
+          , _react2.default.createElement('p', { className: "text-gray-300 text-sm leading-relaxed"  ,}, "Every document today is speaking to multiple audiences at once. The press statement will be read by players. The internal memo might leak. The investor talking points might need to become public later. Ask yourself: "
                                                  , _react2.default.createElement('span', { className: "text-white italic" ,}, "who else might see this, and what happens if they do?"          )
           )
         )
