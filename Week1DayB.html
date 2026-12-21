@@ -148,29 +148,6 @@ function DayBUpdate() {
           ))
         )
 
-        /* Instructor Prompt - Only shows when all updates visible */
-        , showAll && (
-          _react2.default.createElement('div', { className: "mt-8 bg-gray-900 rounded-lg p-5 border border-gray-800"     ,}
-            , _react2.default.createElement('p', { className: "text-yellow-500 font-semibold text-sm uppercase tracking-wide mb-3"     ,}, "Now Ask Your Students"
-
-            )
-            , _react2.default.createElement('div', { className: "space-y-3 text-gray-300" ,}
-              , _react2.default.createElement('p', { className: "flex items-start gap-2"  ,}
-                , _react2.default.createElement('span', { className: "text-yellow-500 font-bold" ,}, "→"), "\"What's changed since Monday? What's more urgent now?\""
-
-              )
-              , _react2.default.createElement('p', { className: "flex items-start gap-2"  ,}
-                , _react2.default.createElement('span', { className: "text-yellow-500 font-bold" ,}, "→"), "\"For your function specifically—does this new information change what you need to write?\""
-
-              )
-              , _react2.default.createElement('p', { className: "flex items-start gap-2"  ,}
-                , _react2.default.createElement('span', { className: "text-yellow-500 font-bold" ,}, "→"), "\"You have 40 minutes. Go.\""
-
-              )
-            )
-          )
-        )
-
         /* Function Reminder Cards */
         , showAll && (
           _react2.default.createElement('div', { className: "mt-8 grid grid-cols-2 gap-3"   ,}
