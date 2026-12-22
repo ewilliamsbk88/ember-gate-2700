@@ -103,17 +103,10 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
   <p class="more">And six more people who make the whole thing run.</p>
 </div></section>
 
-<section class="stage" id="s4"><div class="wrap launch">
-  <div class="eyebrow">Friday, January 9</div>
-  <div class="big">19</div>
-  <div class="unit">days to launch</div>
-  <div class="when">Wednesday, January 28</div>
-  <p class="sub">Everything left is polish and paperwork. The studio is tired, proud, and ready.</p>
-</div></section>
-
-<section class="stage" id="s5"><div class="wrap">
+<section class="stage" id="s4"><div class="wrap">
   <div class="eyebrow">Friday, January 9</div>
   <h1>The best week yet</h1>
+  <p class="lede">19 days to launch, set for Wednesday, January 28.</p>
   <div class="chan"><div class="chead"># general</div><div class="cbody">
     <div class="msg"><div class="av2" style="background:#2563eb">P</div><div><div class="who"><b>Priya (Producer)</b><span>5:42 PM</span></div><p>Okay everyone, stop what you're doing for one minute. The ramp test finished clean this afternoon: 1,500 concurrent, no drops, no desyncs. Art is locked, audio is locked, the build is feature complete. Launch is 19 days out and everything left is polish and paperwork. Alex, Marcus, that load balancer is the reason it held. Best week this studio has ever had. Go home. Sleep. 🎉</p></div></div>
     <div class="msg"><div class="av2" style="background:#16a34a">C</div><div><div class="who"><b>Casey (Art Lead)</b><span>5:46 PM</span></div><p>ART LOCKED. I'm going to lie on the floor now.</p></div></div>
@@ -123,7 +116,7 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
   </div></div>
 </div></section>
 
-<section class="stage" id="s6"><div class="wrap sit">
+<section class="stage" id="s5"><div class="wrap sit">
   <div class="eyebrow">Monday, January 12</div>
   <h1>Monday Morning, Two Weeks to Launch</h1>
   <p>The game is good. Really good. After two years of development, Shattered Vigil is nearly ready. The combat feels tight. The art direction is striking. Early testers have been enthusiastic.</p>
@@ -136,14 +129,14 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
 
 <div class="nav">
   <button class="btn ghost" id="back" disabled>Back</button>
-  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
   <button class="btn" id="next">Next</button>
 </div>
 
 <script>
 (function(){
-  var n=6, cur=1;
-  var stages=[1,2,3,4,5,6].map(function(i){return document.getElementById('s'+i)});
+  var n=5, cur=1;
+  var stages=[1,2,3,4,5].map(function(i){return document.getElementById('s'+i)});
   var dots=document.querySelectorAll('#dots i');
   var back=document.getElementById('back'), next=document.getElementById('next');
   function show(k){
