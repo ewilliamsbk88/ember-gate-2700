@@ -45,6 +45,9 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
 .launch .unit{letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:8px 0 26px}
 .launch .when{font-size:1.25rem;margin-bottom:6px}
 .launch .sub{color:var(--mute);max-width:520px;margin:0 auto 34px}
+/* monday */
+.sit p{color:#cfd3de;margin-bottom:16px}
+.sit .final{font-size:1.5rem;font-weight:700;color:var(--red);margin:26px 0 30px}
 /* nav */
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:center;align-items:center;gap:16px;padding:14px;background:linear-gradient(to top,rgba(7,8,12,.95),rgba(7,8,12,0))}
 .btn{background:var(--amber);color:#07080c;border:0;border-radius:10px;padding:10px 22px;font-weight:700;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-block}
@@ -98,19 +101,29 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
   <div class="unit">days to launch</div>
   <div class="when">Wednesday, January 28</div>
   <p class="sub">Everything left is polish and paperwork. The studio is tired, proud, and ready.</p>
+</div></section>
+
+<section class="stage" id="s5"><div class="wrap sit">
+  <div class="eyebrow">Monday, January 12</div>
+  <h1>Monday Morning, Two Weeks to Launch</h1>
+  <p>The game is good. Really good. After two years of development, Shattered Vigil is nearly ready. The combat feels tight. The art direction is striking. Early testers have been enthusiastic.</p>
+  <p>You've poured everything into this—savings, credit cards, a small seed investment from an angel investor named Diana Reyes who believed in three first-time founders with a bold idea. The Kickstarter backers who funded the prototype have been patient, but their patience has limits.</p>
+  <p>Now the momentum is building. A streamer with 400k followers has agreed to play the game on launch day. Preorders have been climbing steadily. The gaming press is starting to pay attention. Everything you've worked for is two weeks away.</p>
+  <p>It's Monday morning. You open Slack.</p>
+  <p class="final">Something is wrong.</p>
   <a class="btn" href="Week1DayA.html">Continue to Day 1</a>
 </div></section>
 
 <div class="nav">
   <button class="btn ghost" id="back" disabled>Back</button>
-  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
   <button class="btn" id="next">Next</button>
 </div>
 
 <script>
 (function(){
-  var n=4, cur=1;
-  var stages=[1,2,3,4].map(function(i){return document.getElementById('s'+i)});
+  var n=5, cur=1;
+  var stages=[1,2,3,4,5].map(function(i){return document.getElementById('s'+i)});
   var dots=document.querySelectorAll('#dots i');
   var back=document.getElementById('back'), next=document.getElementById('next');
   function show(k){
