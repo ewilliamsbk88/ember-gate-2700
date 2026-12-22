@@ -48,6 +48,14 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
 /* monday */
 .sit p{color:#cfd3de;margin-bottom:16px}
 .sit .final{font-size:1.5rem;font-weight:700;color:var(--red);margin:26px 0 30px}
+/* friday scene */
+.chan{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:18px}
+.chead{padding:12px 16px;border-bottom:1px solid var(--line);font-weight:650;background:#0d1017}
+.cbody{padding:16px}
+.msg{display:flex;gap:12px;margin-bottom:16px}
+.av2{width:40px;height:40px;flex:0 0 40px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff}
+.who b{font-weight:650}.who span{color:var(--mute);font-size:.75rem;margin-left:8px}
+.msg p{color:#cfd3de;margin-top:2px}
 /* nav */
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;justify-content:center;align-items:center;gap:16px;padding:14px;background:linear-gradient(to top,rgba(7,8,12,.95),rgba(7,8,12,0))}
 .btn{background:var(--amber);color:#07080c;border:0;border-radius:10px;padding:10px 22px;font-weight:700;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-block}
@@ -103,7 +111,19 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
   <p class="sub">Everything left is polish and paperwork. The studio is tired, proud, and ready.</p>
 </div></section>
 
-<section class="stage" id="s5"><div class="wrap sit">
+<section class="stage" id="s5"><div class="wrap">
+  <div class="eyebrow">Friday, January 9</div>
+  <h1>The best week yet</h1>
+  <div class="chan"><div class="chead"># general</div><div class="cbody">
+    <div class="msg"><div class="av2" style="background:#2563eb">P</div><div><div class="who"><b>Priya (Producer)</b><span>5:42 PM</span></div><p>Okay everyone, stop what you're doing for one minute. The ramp test finished clean this afternoon: 1,500 concurrent, no drops, no desyncs. Art is locked, audio is locked, the build is feature complete. Launch is 19 days out and everything left is polish and paperwork. Alex, Marcus, that load balancer is the reason it held. Best week this studio has ever had. Go home. Sleep. 🎉</p></div></div>
+    <div class="msg"><div class="av2" style="background:#16a34a">C</div><div><div class="who"><b>Casey (Art Lead)</b><span>5:46 PM</span></div><p>ART LOCKED. I'm going to lie on the floor now.</p></div></div>
+    <div class="msg"><div class="av2" style="background:#ea580c">J</div><div><div class="who"><b>Jordan (QA)</b><span>5:51 PM</span></div><p>Launch checklist is at 11 of 14. I'll send the last three Monday. Genuinely great work, everyone.</p></div></div>
+    <div class="msg"><div class="av2" style="background:#9333ea">A</div><div><div class="who"><b>Alex (Backend Dev)</b><span>5:58 PM</span></div><p>Good week. Don't jinx it.</p></div></div>
+    <div class="msg"><div class="av2" style="background:#4f46e5">M</div><div><div class="who"><b>Marcus Chen</b><span>6:41 PM</span></div><p>Thanks. Have a good weekend.</p></div></div>
+  </div></div>
+</div></section>
+
+<section class="stage" id="s6"><div class="wrap sit">
   <div class="eyebrow">Monday, January 12</div>
   <h1>Monday Morning, Two Weeks to Launch</h1>
   <p>The game is good. Really good. After two years of development, Shattered Vigil is nearly ready. The combat feels tight. The art direction is striking. Early testers have been enthusiastic.</p>
@@ -116,14 +136,14 @@ h1{font-size:1.9rem;font-weight:650;margin-bottom:6px}
 
 <div class="nav">
   <button class="btn ghost" id="back" disabled>Back</button>
-  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+  <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
   <button class="btn" id="next">Next</button>
 </div>
 
 <script>
 (function(){
-  var n=5, cur=1;
-  var stages=[1,2,3,4,5].map(function(i){return document.getElementById('s'+i)});
+  var n=6, cur=1;
+  var stages=[1,2,3,4,5,6].map(function(i){return document.getElementById('s'+i)});
   var dots=document.querySelectorAll('#dots i');
   var back=document.getElementById('back'), next=document.getElementById('next');
   function show(k){
